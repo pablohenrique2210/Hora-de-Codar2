@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body><!--Escreva um programa para ler 2 valores inteiros informados pelo usuário e uma das seguintes operações a serem executadas (codificada da seguinte forma: 1. Adição, 2. Subtração, 3. Divisão, 4. Multiplicação).
+O programa deve calcular e escrever o resultado dessa operação sobre os dois valores lidos. -->
+    <script>
+        let valor1 = parseInt(prompt("Digite o primeiro valor:"));
+        let valor2 = parseInt(prompt("Digite o segundo valor:"));
+        let operacao = parseInt(prompt("Escolha a operação:\n1. Adição\n2. Subtração\n3. Divisão\n4. Multiplicação"));
+
+        let resultado;
+
+        switch (operacao) {
+            case 1:
+                resultado = valor1 + valor2;
+                alert("Resultado da Adição: " + resultado);
+                break;
+            case 2:
+                resultado = valor1 - valor2;
+                alert("Resultado da Subtração: " + resultado);
+                break;
+            case 3:
+                if (valor2 !== 0) {
+                    resultado = valor1 / valor2;
+                    alert("Resultado da Divisão: " + resultado);
+                } else {
+                    alert("Erro: Divisão por zero não é permitida.");
+                }
+                break;
+            case 4:
+                resultado = valor1 * valor2;
+                alert("Resultado da Multiplicação: " + resultado);
+                break;
+            default:
+                alert("Operação inválida. Por favor, escolha uma operação entre 1 e 4.");
+        }
+    </script>
+</body>
+</html>

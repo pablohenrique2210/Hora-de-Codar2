@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var valores = [];
+        for (var i = 0; i < 4; i++) {
+            var valor = parseFloat(prompt("Digite o " + (i + 1) + "º valor:"));
+            valores.push(valor);
+        }
+        var primeiro = valores[0];
+        var ultimo = valores[3];
+        var maior = Math.max(...valores);
+
+        document.write("Primeiro valor: " + primeiro + "<br>");
+        document.write("Último valor: " + ultimo + "<br>");
+        document.write("Maior valor: " + maior);
+    </script>
+</body>
+</html>

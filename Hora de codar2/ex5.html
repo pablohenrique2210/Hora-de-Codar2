@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exibir Valores e Média</title>
+</head>
+<body>
+    <!-- 5. Faça um programa que leia 6 valores informados pelo usuário, calcule, exiba os números informados e escreva a média aritmética desses valores lidos. -->
+    <script>
+        var valores = [];
+        var soma = 0;
+        for (var i = 0; i < 6; i++) {
+            var valor = parseFloat(prompt("Digite o " + (i + 1) + "º valor:"));
+            valores.push(valor);
+            soma += valor;
+        }
+        var media = soma / 6;
+
+        // Exibe os valores informados
+        document.write("<h3>Valores informados:</h3>");
+        document.write(valores.join(", ") + "<br>");
+        // Exibe a média aritmética
+        document.write("<h3>Média aritmética:</h3>");
+        document.write(media.toFixed(2));
+    </script>
+</body>
+</html>
